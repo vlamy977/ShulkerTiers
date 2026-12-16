@@ -9,7 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - run: unzip -q ShulkerTiers-Source.zip
+      - run: unzip -q "ShulkerTiers-Source"*.zip
       - run: mvn -B package
         working-directory: ShulkerTiers
       - uses: actions/upload-artifact@v4
